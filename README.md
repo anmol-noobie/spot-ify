@@ -1,6 +1,6 @@
-# Spot-ify
+# Spot-ify — Vision-Based Smart Parking Lot Occupancy & Space Vacancy Detection
 
-## Vision-Based Smart Parking Lot Occupancy and Space Vacancy Detection
+## Overview
 
 Spot-ify finds parking spaces in an image with a custom PyTorch locator, then classifies every detected space as **vacant** or **occupied** with a second custom CNN. Both networks are written from scratch — no pretrained weights, no YOLO, no external inference API.
 
