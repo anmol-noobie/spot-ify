@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.9940711462450593,
+  "precision_occupied": 0.9821428571428571,
+  "recall_occupied": 0.9166666666666666,
+  "f1_occupied": 0.9482758620689655,
+  "test_samples": 1012
+}

@@ -1,0 +1,35 @@
+{
+  "train": {
+    "samples": 3256,
+    "vacant": 2550,
+    "occupied": 706,
+    "groups": [
+      "PKLot/PKLot/PUCPR/Cloudy/2012-09-12",
+      "PKLot/PKLot/PUCPR/Sunny/2012-10-15",
+      "PKLot/PKLot/UFPR04/Cloudy/2012-12-17",
+      "PKLot/PKLot/UFPR04/Cloudy/2012-12-22",
+      "PKLot/PKLot/UFPR04/Cloudy/2013-01-20",
+      "PKLot/PKLot/UFPR04/Cloudy/2013-01-22",
+      "PKLot/PKLot/UFPR04/Rainy/2012-12-26",
+      "PKLot/PKLot/UFPR04/Sunny/2012-12-18"
+    ]
+  },
+  "validation": {
+    "samples": 572,
+    "vacant": 422,
+    "occupied": 150,
+    "groups": [
+      "PKLot/PKLot/UFPR04/Cloudy/2012-12-29",
+      "PKLot/PKLot/UFPR05/Sunny/2013-04-14"
+    ]
+  },
+  "test": {
+    "samples": 1012,
+    "vacant": 952,
+    "occupied": 60,
+    "groups": [
+      "PKLot/PKLot/PUCPR/Sunny/2012-09-15",
+      "PKLot/PKLot/UFPR04/Rainy/2012-12-21"
+    ]
+  }
+}

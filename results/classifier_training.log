@@ -1,0 +1,14 @@
+Epoch 1/12 - train_acc=0.9536 val_acc=0.9738
+Epoch 2/12 - train_acc=0.9932 val_acc=0.9615
+Epoch 3/12 - train_acc=0.9963 val_acc=0.9913
+Epoch 4/12 - train_acc=0.9957 val_acc=0.9668
+Epoch 5/12 - train_acc=0.9969 val_acc=0.9703
+Epoch 6/12 - train_acc=0.9994 val_acc=0.9913
+Epoch 7/12 - train_acc=0.9975 val_acc=0.9038
+Epoch 8/12 - train_acc=0.9991 val_acc=0.9615
+Epoch 9/12 - train_acc=0.9997 val_acc=0.9703
+Epoch 10/12 - train_acc=0.9997 val_acc=0.9685
+Epoch 11/12 - train_acc=0.9991 val_acc=0.9056
+Epoch 12/12 - train_acc=0.9985 val_acc=0.8724
+Best validation accuracy: 0.9913
+Model saved to: C:\Users\ANMOL BHARDWAJ\Desktop\parking cv\models\parking_cnn.pth

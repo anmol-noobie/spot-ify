@@ -1,0 +1,60 @@
+{
+  "device": "cuda",
+  "frame_size": [
+    512,
+    512
+  ],
+  "epochs": 80,
+  "batch_size": 4,
+  "train_frames": 337,
+  "validation_frames": 100,
+  "test_frames": 100,
+  "best_epoch": 46,
+  "best_combined_validation_f1": 0.8364425593751703,
+  "best_validation": {
+    "upright": {
+      "precision_iou_50": 0.8862900323857502,
+      "recall_iou_50": 0.8796428571428572,
+      "f1_iou_50": 0.8829539343968453,
+      "true_positives": 2463,
+      "false_positives": 316,
+      "false_negatives": 337,
+      "frames": 100,
+      "frame_rotation": 0
+    },
+    "rotated90": {
+      "precision_iou_50": 0.8012490815576782,
+      "recall_iou_50": 0.7789285714285714,
+      "f1_iou_50": 0.7899311843534952,
+      "true_positives": 2181,
+      "false_positives": 541,
+      "false_negatives": 619,
+      "frames": 100,
+      "frame_rotation": 90
+    },
+    "combined_f1": 0.8364425593751703
+  },
+  "test": {
+    "upright": {
+      "precision_iou_50": 0.8269732550554468,
+      "recall_iou_50": 0.7925914348233823,
+      "f1_iou_50": 0.809417398244214,
+      "true_positives": 5071,
+      "false_positives": 1061,
+      "false_negatives": 1327,
+      "frames": 100,
+      "frame_rotation": 0
+    },
+    "rotated90": {
+      "precision_iou_50": 0.7279137287432601,
+      "recall_iou_50": 0.8229134104407627,
+      "f1_iou_50": 0.7725038515149292,
+      "true_positives": 5265,
+      "false_positives": 1968,
+      "false_negatives": 1133,
+      "frames": 100,
+      "frame_rotation": 90
+    },
+    "combined_f1": 0.7909606248795715
+  }
+}

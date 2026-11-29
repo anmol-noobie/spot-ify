@@ -1,0 +1,130 @@
+{
+  "split": "test",
+  "annotations": 100,
+  "models": {
+    "models\\baseline_backup\\space_detector.pth": {
+      "model": "models\\baseline_backup\\space_detector.pth",
+      "frame_size": [
+        512,
+        288
+      ],
+      "upright": {
+        "precision_iou_50": 0.8926186608915359,
+        "recall_iou_50": 0.7730540793998124,
+        "f1_iou_50": 0.8285451042800905,
+        "true_positives": 4946,
+        "false_positives": 595,
+        "false_negatives": 1452,
+        "proposals": 5541,
+        "proposals_per_frame": 55.41,
+        "frames": 100,
+        "frame_rotation": 0,
+        "tta": false
+      },
+      "upright_tta": {
+        "precision_iou_50": 0.8926186608915359,
+        "recall_iou_50": 0.7730540793998124,
+        "f1_iou_50": 0.8285451042800905,
+        "true_positives": 4946,
+        "false_positives": 595,
+        "false_negatives": 1452,
+        "proposals": 5541,
+        "proposals_per_frame": 55.41,
+        "frames": 100,
+        "frame_rotation": 0,
+        "tta": "auto"
+      },
+      "rotated90": {
+        "precision_iou_50": 0.016129032258064516,
+        "recall_iou_50": 0.00015629884338855892,
+        "f1_iou_50": 0.0003095975232198142,
+        "true_positives": 1,
+        "false_positives": 61,
+        "false_negatives": 6397,
+        "proposals": 62,
+        "proposals_per_frame": 0.62,
+        "frames": 100,
+        "frame_rotation": 90,
+        "tta": false
+      },
+      "rotated90_tta": {
+        "precision_iou_50": 0.4497479988141121,
+        "recall_iou_50": 0.2371053454204439,
+        "f1_iou_50": 0.31051069491351957,
+        "true_positives": 1517,
+        "false_positives": 1856,
+        "false_negatives": 4881,
+        "proposals": 3373,
+        "proposals_per_frame": 33.73,
+        "frames": 100,
+        "frame_rotation": 90,
+        "tta": "auto"
+      },
+      "tta_mode": "auto (engages when upright proposals < 8)"
+    },
+    "models\\space_detector_candidate.pth": {
+      "model": "models\\space_detector_candidate.pth",
+      "frame_size": [
+        512,
+        512
+      ],
+      "upright": {
+        "precision_iou_50": 0.8269732550554468,
+        "recall_iou_50": 0.7925914348233823,
+        "f1_iou_50": 0.809417398244214,
+        "true_positives": 5071,
+        "false_positives": 1061,
+        "false_negatives": 1327,
+        "proposals": 6132,
+        "proposals_per_frame": 61.32,
+        "frames": 100,
+        "frame_rotation": 0,
+        "tta": false
+      },
+      "upright_tta": {
+        "precision_iou_50": 0.8269732550554468,
+        "recall_iou_50": 0.7925914348233823,
+        "f1_iou_50": 0.809417398244214,
+        "true_positives": 5071,
+        "false_positives": 1061,
+        "false_negatives": 1327,
+        "proposals": 6132,
+        "proposals_per_frame": 61.32,
+        "frames": 100,
+        "frame_rotation": 0,
+        "tta": "auto"
+      },
+      "rotated90": {
+        "precision_iou_50": 0.7279137287432601,
+        "recall_iou_50": 0.8229134104407627,
+        "f1_iou_50": 0.7725038515149292,
+        "true_positives": 5265,
+        "false_positives": 1968,
+        "false_negatives": 1133,
+        "proposals": 7233,
+        "proposals_per_frame": 72.33,
+        "frames": 100,
+        "frame_rotation": 90,
+        "tta": false
+      },
+      "rotated90_tta": {
+        "precision_iou_50": 0.7279137287432601,
+        "recall_iou_50": 0.8229134104407627,
+        "f1_iou_50": 0.7725038515149292,
+        "true_positives": 5265,
+        "false_positives": 1968,
+        "false_negatives": 1133,
+        "proposals": 7233,
+        "proposals_per_frame": 72.33,
+        "frames": 100,
+        "frame_rotation": 90,
+        "tta": "auto"
+      },
+      "tta_mode": "auto (engages when upright proposals < 8)"
+    }
+  },
+  "online_photos": {
+    "status": "skipped",
+    "reason": "Online photo directory not found or empty: C:\\Users\\ANMOL BHARDWAJ\\Desktop\\parking cv\\unused\\online_photos"
+  }
+}

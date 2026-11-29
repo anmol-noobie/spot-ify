@@ -1,0 +1,12 @@
+{
+  "source_image": "dataset\\raw\\PKLot\\PKLot\\PUCPR\\Cloudy\\2012-09-12\\2012-09-12_07_28_48.jpg",
+  "source_annotation": "dataset\\raw\\PKLot\\PKLot\\PUCPR\\Cloudy\\2012-09-12\\2012-09-12_07_28_48.xml",
+  "ground_truth_spaces": 99,
+  "ground_truth_occupied": 27,
+  "ground_truth_vacant": 72,
+  "predicted_spaces": 99,
+  "predicted_occupied": 24,
+  "predicted_vacant": 75,
+  "predicted_occupancy_percent": 24.242424242424242,
+  "capture_group": "PKLot/PKLot/PUCPR/Cloudy/2012-09-12"
+}

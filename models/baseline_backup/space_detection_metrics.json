@@ -1,0 +1,17 @@
+{
+  "device": "cuda",
+  "train_frames": 59,
+  "validation_frames": 23,
+  "test_frames": 18,
+  "best_epoch": 30,
+  "best_validation_f1_iou_50": 0.44300278035217794,
+  "test": {
+    "precision_iou_50": 0.9192618223760092,
+    "recall_iou_50": 0.8524064171122995,
+    "f1_iou_50": 0.8845726970033295,
+    "true_positives": 797,
+    "false_positives": 70,
+    "false_negatives": 138,
+    "frames": 18
+  }
+}

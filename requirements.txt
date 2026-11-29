@@ -1,0 +1,10 @@
+numpy<2
+pyarrow==17.0.0
+opencv-python==4.10.0.84
+torch
+torchvision
+matplotlib
+scikit-learn
+streamlit
+Pillow
+pytest
